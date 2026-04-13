@@ -1,0 +1,116 @@
+[
+    {
+        "type": "text",
+        "text": "C’est le seul moyen connu actuellement pour convertir directement la lumière en électricité. ",
+        "bbox": [
+            112,
+            83,
+            851,
+            101
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "La cellule photovoltaïque constitue l’élément de base des panneaux solaires photovoltaïques. Il s’agit d’un dispositif semi-conducteur à base de silicium délivrant une tension de l’ordre de $0 . 5 \\dot { 2 } 0 . 6 \\dot { 7 }$ : ",
+        "bbox": [
+            109,
+            131,
+            888,
+            198
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/4cd1a7786678e890d103d6aafd2036c9867d2d7dcfb2a546a2b9983a67cb4a5d.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            278,
+            213,
+            584,
+            384
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "U ≈ 0,5 V à 0,6 V ",
+        "bbox": [
+            598,
+            311,
+            749,
+            328
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "La cellule photovoltaïque est fabriquée à partir de deux couches de silicium (matériau semiconducteur) : ",
+        "bbox": [
+            108,
+            402,
+            884,
+            444
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "une couche dopée avec du bore qui possède moins d'électrons que le silicium, cette zone est donc dopée positivement (zone P),   \nune couche dopée avec du phosphore qui possède plus d'électrons que le silicium, cette zone est donc dopée négativement (zone N). ",
+        "bbox": [
+            143,
+            451,
+            884,
+            544
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/6a91402cafd84a434a42c97f40489f46efa5d7e7314c03697afad43a6086a401.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            309,
+            563,
+            637,
+            701
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Lorsqu'un photon de la lumière arrive, son énergie crée une rupture entre un atome de silicium et un électron, modifiant les charges électriques. Les atomes, chargés positivement, vont alors dans la zone $\\mathrm { \\bf P }$ et les électrons, chargés négativement, dans la zone N. Une différence de potentiel électrique, c'est $\\grave { \\mathbf { a } } \\cdot \\grave { \\mathbf { a } } .$ -dire une tension électrique, est ainsi créée. C'est ce qu'on appelle l'effet photovoltaïque ",
+        "bbox": [
+            113,
+            721,
+            879,
+            839
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "A la surface, le contact électrique (électrode négative) est établi par la grille afin de permettre à la lumière du soleil de passer à travers les contacts et de pénétrer dans le silicium. ",
+        "bbox": [
+            114,
+            869,
+            887,
+            913
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "5/12 ",
+        "bbox": [
+            824,
+            906,
+            886,
+            924
+        ],
+        "page_idx": 0
+    }
+]

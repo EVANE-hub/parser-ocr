@@ -1,0 +1,780 @@
+[
+    {
+        "layout_dets": [
+            {
+                "category_id": 1,
+                "poly": [
+                    282,
+                    2527,
+                    2176,
+                    2527,
+                    2176,
+                    2938,
+                    282,
+                    2938
+                ],
+                "score": 0.973
+            },
+            {
+                "category_id": 3,
+                "poly": [
+                    766,
+                    1975,
+                    1577,
+                    1975,
+                    1577,
+                    2455,
+                    766,
+                    2455
+                ],
+                "score": 0.965
+            },
+            {
+                "category_id": 3,
+                "poly": [
+                    690,
+                    747,
+                    1448,
+                    747,
+                    1448,
+                    1346,
+                    690,
+                    1346
+                ],
+                "score": 0.956
+            },
+            {
+                "category_id": 1,
+                "poly": [
+                    355,
+                    1582,
+                    2188,
+                    1582,
+                    2188,
+                    1906,
+                    355,
+                    1906
+                ],
+                "score": 0.955
+            },
+            {
+                "category_id": 1,
+                "poly": [
+                    283,
+                    3045,
+                    2196,
+                    3045,
+                    2196,
+                    3198,
+                    283,
+                    3198
+                ],
+                "score": 0.929
+            },
+            {
+                "category_id": 1,
+                "poly": [
+                    1481,
+                    1090,
+                    1855,
+                    1090,
+                    1855,
+                    1150,
+                    1481,
+                    1150
+                ],
+                "score": 0.897
+            },
+            {
+                "category_id": 1,
+                "poly": [
+                    279,
+                    293,
+                    2107,
+                    293,
+                    2107,
+                    355,
+                    279,
+                    355
+                ],
+                "score": 0.881
+            },
+            {
+                "category_id": 1,
+                "poly": [
+                    272,
+                    462,
+                    2197,
+                    462,
+                    2197,
+                    696,
+                    272,
+                    696
+                ],
+                "score": 0.867
+            },
+            {
+                "category_id": 0,
+                "poly": [
+                    285,
+                    1502,
+                    561,
+                    1502,
+                    561,
+                    1556,
+                    285,
+                    1556
+                ],
+                "score": 0.709
+            },
+            {
+                "category_id": 1,
+                "poly": [
+                    270,
+                    1409,
+                    2188,
+                    1409,
+                    2188,
+                    1555,
+                    270,
+                    1555
+                ],
+                "score": 0.587
+            },
+            {
+                "category_id": 1,
+                "poly": [
+                    2041,
+                    3173,
+                    2193,
+                    3173,
+                    2193,
+                    3237,
+                    2041,
+                    3237
+                ],
+                "score": 0.284
+            },
+            {
+                "category_id": 13,
+                "poly": [
+                    289,
+                    637,
+                    519,
+                    637,
+                    519,
+                    696,
+                    289,
+                    696
+                ],
+                "score": 0.75,
+                "latex": "0 . 5 \\dot { 2 } 0 . 6 \\dot { 7 }"
+            },
+            {
+                "category_id": 13,
+                "poly": [
+                    798,
+                    2794,
+                    828,
+                    2794,
+                    828,
+                    2840,
+                    798,
+                    2840
+                ],
+                "score": 0.38,
+                "latex": "\\grave { \\mathbf { a } } \\cdot \\grave { \\mathbf { a } } ."
+            },
+            {
+                "category_id": 13,
+                "poly": [
+                    545,
+                    2708,
+                    584,
+                    2708,
+                    584,
+                    2755,
+                    545,
+                    2755
+                ],
+                "score": 0.3,
+                "latex": "\\mathrm { \\bf P }"
+            },
+            {
+                "category_id": 15,
+                "poly": [
+                    870.0,
+                    1984.0,
+                    953.0,
+                    1984.0,
+                    953.0,
+                    2022.0,
+                    870.0,
+                    2022.0
+                ],
+                "score": 0.999,
+                "text": "rayon"
+            },
+            {
+                "category_id": 15,
+                "poly": [
+                    869.0,
+                    2014.0,
+                    962.0,
+                    2014.0,
+                    962.0,
+                    2054.0,
+                    869.0,
+                    2054.0
+                ],
+                "score": 0.999,
+                "text": "solaire"
+            },
+            {
+                "category_id": 15,
+                "poly": [
+                    1431.0,
+                    2051.0,
+                    1532.0,
+                    2051.0,
+                    1532.0,
+                    2091.0,
+                    1431.0,
+                    2091.0
+                ],
+                "score": 0.999,
+                "text": "silicium"
+            },
+            {
+                "category_id": 15,
+                "poly": [
+                    1428.0,
+                    2077.0,
+                    1530.0,
+                    2077.0,
+                    1530.0,
+                    2124.0,
+                    1428.0,
+                    2124.0
+                ],
+                "score": 0.968,
+                "text": "dopé n"
+            },
+            {
+                "category_id": 15,
+                "poly": [
+                    808.0,
+                    2313.0,
+                    930.0,
+                    2313.0,
+                    930.0,
+                    2355.0,
+                    808.0,
+                    2355.0
+                ],
+                "score": 0.999,
+                "text": "électrons"
+            },
+            {
+                "category_id": 15,
+                "poly": [
+                    1427.0,
+                    2320.0,
+                    1581.0,
+                    2320.0,
+                    1581.0,
+                    2364.0,
+                    1427.0,
+                    2364.0
+                ],
+                "score": 0.974,
+                "text": "jonction pn"
+            },
+            {
+                "category_id": 15,
+                "poly": [
+                    812.0,
+                    2357.0,
+                    1008.0,
+                    2357.0,
+                    1008.0,
+                    2407.0,
+                    812.0,
+                    2407.0
+                ],
+                "score": 0.942,
+                "text": "\"trous\" contact"
+            },
+            {
+                "category_id": 15,
+                "poly": [
+                    1432.0,
+                    2363.0,
+                    1537.0,
+                    2363.0,
+                    1537.0,
+                    2406.0,
+                    1432.0,
+                    2406.0
+                ],
+                "score": 0.929,
+                "text": "silicium"
+            },
+            {
+                "category_id": 15,
+                "poly": [
+                    899.0,
+                    2395.0,
+                    997.0,
+                    2395.0,
+                    997.0,
+                    2440.0,
+                    899.0,
+                    2440.0
+                ],
+                "score": 0.947,
+                "text": "arrière"
+            },
+            {
+                "category_id": 15,
+                "poly": [
+                    1432.0,
+                    2393.0,
+                    1537.0,
+                    2393.0,
+                    1537.0,
+                    2444.0,
+                    1432.0,
+                    2444.0
+                ],
+                "score": 0.996,
+                "text": "dopé p"
+            },
+            {
+                "category_id": 15,
+                "poly": [
+                    1374.0,
+                    2000.5,
+                    1451.0,
+                    2000.5,
+                    1451.0,
+                    2038.5,
+                    1374.0,
+                    2038.5
+                ],
+                "score": 0.989,
+                "text": "grille"
+            },
+            {
+                "category_id": 15,
+                "poly": [
+                    1217.0,
+                    739.0,
+                    1375.0,
+                    739.0,
+                    1375.0,
+                    803.0,
+                    1217.0,
+                    803.0
+                ],
+                "score": 1.0,
+                "text": "Courant"
+            },
+            {
+                "category_id": 15,
+                "poly": [
+                    1217.0,
+                    800.0,
+                    1362.0,
+                    800.0,
+                    1362.0,
+                    845.0,
+                    1217.0,
+                    845.0
+                ],
+                "score": 1.0,
+                "text": "continu"
+            },
+            {
+                "category_id": 15,
+                "poly": [
+                    1408.0,
+                    833.0,
+                    1451.0,
+                    833.0,
+                    1451.0,
+                    880.0,
+                    1408.0,
+                    880.0
+                ],
+                "score": 0.999,
+                "text": "+"
+            },
+            {
+                "category_id": 15,
+                "poly": [
+                    285.0,
+                    1500.0,
+                    568.0,
+                    1500.0,
+                    568.0,
+                    1557.0,
+                    285.0,
+                    1557.0
+                ],
+                "score": 0.977,
+                "text": "conducteur) :"
+            },
+            {
+                "category_id": 15,
+                "poly": [
+                    282.0,
+                    2525.0,
+                    2178.0,
+                    2525.0,
+                    2178.0,
+                    2599.0,
+                    282.0,
+                    2599.0
+                ],
+                "score": 0.995,
+                "text": "Lorsqu'un photon de la lumière arrive, son énergie crée une rupture entre un atome de silicium"
+            },
+            {
+                "category_id": 15,
+                "poly": [
+                    284.0,
+                    2617.0,
+                    2162.0,
+                    2617.0,
+                    2162.0,
+                    2685.0,
+                    284.0,
+                    2685.0
+                ],
+                "score": 0.996,
+                "text": "et un électron, modifiant les charges électriques. Les atomes, chargés positivement, vont alors"
+            },
+            {
+                "category_id": 15,
+                "poly": [
+                    284.0,
+                    2701.0,
+                    544.0,
+                    2701.0,
+                    544.0,
+                    2768.0,
+                    284.0,
+                    2768.0
+                ],
+                "score": 1.0,
+                "text": "dans la zone"
+            },
+            {
+                "category_id": 15,
+                "poly": [
+                    585.0,
+                    2701.0,
+                    2047.0,
+                    2701.0,
+                    2047.0,
+                    2768.0,
+                    585.0,
+                    2768.0
+                ],
+                "score": 0.992,
+                "text": "et les électrons, chargés négativement, dans la zone N. Une différence de"
+            },
+            {
+                "category_id": 15,
+                "poly": [
+                    280.0,
+                    2784.0,
+                    797.0,
+                    2784.0,
+                    797.0,
+                    2858.0,
+                    280.0,
+                    2858.0
+                ],
+                "score": 0.962,
+                "text": "potentiel électrique, c'est"
+            },
+            {
+                "category_id": 15,
+                "poly": [
+                    829.0,
+                    2784.0,
+                    2128.0,
+                    2784.0,
+                    2128.0,
+                    2858.0,
+                    829.0,
+                    2858.0
+                ],
+                "score": 0.984,
+                "text": "-dire une tension électrique, est ainsi créée. C'est ce qu'on appelle"
+            },
+            {
+                "category_id": 15,
+                "poly": [
+                    281.0,
+                    2868.0,
+                    727.0,
+                    2868.0,
+                    727.0,
+                    2944.0,
+                    281.0,
+                    2944.0
+                ],
+                "score": 0.973,
+                "text": "l'effet photovoltaïque"
+            },
+            {
+                "category_id": 15,
+                "poly": [
+                    422.0,
+                    1579.0,
+                    2192.0,
+                    1579.0,
+                    2192.0,
+                    1653.0,
+                    422.0,
+                    1653.0
+                ],
+                "score": 0.995,
+                "text": "une couche dopée avec du bore qui possède moins d'électrons que le silicium, cette"
+            },
+            {
+                "category_id": 15,
+                "poly": [
+                    436.0,
+                    1674.0,
+                    1314.0,
+                    1674.0,
+                    1314.0,
+                    1733.0,
+                    436.0,
+                    1733.0
+                ],
+                "score": 0.975,
+                "text": "zone est donc dopée positivement (zone P),"
+            },
+            {
+                "category_id": 15,
+                "poly": [
+                    430.0,
+                    1753.0,
+                    2190.0,
+                    1753.0,
+                    2190.0,
+                    1824.0,
+                    430.0,
+                    1824.0
+                ],
+                "score": 0.989,
+                "text": "une couche dopée avec du phosphore qui possède plus d'électrons que le silicium,"
+            },
+            {
+                "category_id": 15,
+                "poly": [
+                    434.0,
+                    1844.0,
+                    1445.0,
+                    1844.0,
+                    1445.0,
+                    1909.0,
+                    434.0,
+                    1909.0
+                ],
+                "score": 0.997,
+                "text": "cette zone est donc dopée négativement (zone N)."
+            },
+            {
+                "category_id": 15,
+                "poly": [
+                    281.0,
+                    3042.0,
+                    2189.0,
+                    3042.0,
+                    2189.0,
+                    3116.0,
+                    281.0,
+                    3116.0
+                ],
+                "score": 0.991,
+                "text": "A la surface, le contact électrique (électrode négative) est établi par la grille afin de permettre"
+            },
+            {
+                "category_id": 15,
+                "poly": [
+                    277.0,
+                    3125.0,
+                    2011.0,
+                    3125.0,
+                    2011.0,
+                    3209.0,
+                    277.0,
+                    3209.0
+                ],
+                "score": 0.99,
+                "text": "à la lumière du soleil de passer à travers les contacts et de pénétrer dans le silicium."
+            },
+            {
+                "category_id": 15,
+                "poly": [
+                    2012.25,
+                    3157.0,
+                    2188.25,
+                    3157.0,
+                    2188.25,
+                    3210.5,
+                    2012.25,
+                    3210.5
+                ],
+                "score": 0.66,
+                "text": "= 112"
+            },
+            {
+                "category_id": 15,
+                "poly": [
+                    1482.0,
+                    1086.0,
+                    1859.0,
+                    1086.0,
+                    1859.0,
+                    1152.0,
+                    1482.0,
+                    1152.0
+                ],
+                "score": 0.996,
+                "text": "U ≈ 0,5 V à 0,6 V"
+            },
+            {
+                "category_id": 15,
+                "poly": [
+                    289.0,
+                    283.0,
+                    2111.0,
+                    283.0,
+                    2111.0,
+                    362.0,
+                    289.0,
+                    362.0
+                ],
+                "score": 0.988,
+                "text": "C’est le seul moyen connu actuellement pour convertir directement la lumière en électricité."
+            },
+            {
+                "category_id": 15,
+                "poly": [
+                    277.0,
+                    454.0,
+                    2192.0,
+                    454.0,
+                    2192.0,
+                    537.0,
+                    277.0,
+                    537.0
+                ],
+                "score": 0.99,
+                "text": "La cellule photovoltaïque constitue l’élément de base des panneaux solaires photovoltaïques."
+            },
+            {
+                "category_id": 15,
+                "poly": [
+                    283.0,
+                    550.0,
+                    2192.0,
+                    550.0,
+                    2192.0,
+                    614.0,
+                    283.0,
+                    614.0
+                ],
+                "score": 0.992,
+                "text": "Il s’agit d’un dispositif semi-conducteur à base de silicium délivrant une tension de l’ordre de"
+            },
+            {
+                "category_id": 16,
+                "poly": [
+                    281.0,
+                    633.0,
+                    288.0,
+                    633.0,
+                    288.0,
+                    702.0,
+                    281.0,
+                    702.0
+                ],
+                "score": 0.201,
+                "text": "′"
+            },
+            {
+                "category_id": 15,
+                "poly": [
+                    520.0,
+                    633.0,
+                    541.0,
+                    633.0,
+                    541.0,
+                    702.0,
+                    520.0,
+                    702.0
+                ],
+                "score": 0.664,
+                "text": ":"
+            },
+            {
+                "category_id": 15,
+                "poly": [
+                    275.0,
+                    1401.0,
+                    2192.0,
+                    1401.0,
+                    2192.0,
+                    1476.0,
+                    275.0,
+                    1476.0
+                ],
+                "score": 0.992,
+                "text": "La cellule photovoltaïque est fabriquée à partir de deux couches de silicium (matériau semi-"
+            },
+            {
+                "category_id": 15,
+                "poly": [
+                    280.0,
+                    1491.0,
+                    574.0,
+                    1491.0,
+                    574.0,
+                    1565.0,
+                    280.0,
+                    1565.0
+                ],
+                "score": 0.997,
+                "text": "conducteur) :"
+            },
+            {
+                "category_id": 15,
+                "poly": [
+                    2042.0,
+                    3164.0,
+                    2202.0,
+                    3164.0,
+                    2202.0,
+                    3244.0,
+                    2042.0,
+                    3244.0
+                ],
+                "score": 0.999,
+                "text": "5/12"
+            }
+        ],
+        "page_info": {
+            "page_no": 0,
+            "width": 2474,
+            "height": 3500
+        }
+    }
+]

@@ -1,0 +1,1679 @@
+{
+    "pdf_info": [
+        {
+            "preproc_blocks": [
+                {
+                    "type": "text",
+                    "bbox": [
+                        186,
+                        195,
+                        1408,
+                        237
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                193,
+                                189,
+                                1410,
+                                241
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        193,
+                                        189,
+                                        1410,
+                                        241
+                                    ],
+                                    "score": 0.988,
+                                    "content": "C’est le seul moyen connu actuellement pour convertir directement la lumière en électricité.",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 0
+                        }
+                    ],
+                    "index": 0
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        181,
+                        308,
+                        1468,
+                        465
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                185,
+                                303,
+                                1464,
+                                358
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        185,
+                                        303,
+                                        1464,
+                                        358
+                                    ],
+                                    "score": 0.99,
+                                    "content": "La cellule photovoltaïque constitue l’élément de base des panneaux solaires photovoltaïques.",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 1
+                        },
+                        {
+                            "bbox": [
+                                189,
+                                367,
+                                1464,
+                                410
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        189,
+                                        367,
+                                        1464,
+                                        410
+                                    ],
+                                    "score": 0.992,
+                                    "content": "Il s’agit d’un dispositif semi-conducteur à base de silicium délivrant une tension de l’ordre de",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 2
+                        },
+                        {
+                            "bbox": [
+                                193,
+                                423,
+                                361,
+                                469
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        193,
+                                        425,
+                                        346,
+                                        465
+                                    ],
+                                    "score": 0.75,
+                                    "content": "0 . 5 \\dot { 2 } 0 . 6 \\dot { 7 }",
+                                    "type": "inline_equation"
+                                },
+                                {
+                                    "bbox": [
+                                        347,
+                                        423,
+                                        361,
+                                        469
+                                    ],
+                                    "score": 0.664,
+                                    "content": ":",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 3
+                        }
+                    ],
+                    "index": 2
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        461,
+                        499,
+                        967,
+                        899
+                    ],
+                    "blocks": [
+                        {
+                            "type": "image_body",
+                            "bbox": [
+                                461,
+                                499,
+                                967,
+                                899
+                            ],
+                            "group_id": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        461,
+                                        499,
+                                        967,
+                                        899
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                461,
+                                                499,
+                                                967,
+                                                899
+                                            ],
+                                            "score": 0.956,
+                                            "type": "image",
+                                            "image_path": "4cd1a7786678e890d103d6aafd2036c9867d2d7dcfb2a546a2b9983a67cb4a5d.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 7.5,
+                            "virtual_lines": [
+                                {
+                                    "bbox": [
+                                        461,
+                                        499,
+                                        967,
+                                        549.0
+                                    ],
+                                    "spans": [],
+                                    "index": 4
+                                },
+                                {
+                                    "bbox": [
+                                        461,
+                                        549.0,
+                                        967,
+                                        599.0
+                                    ],
+                                    "spans": [],
+                                    "index": 5
+                                },
+                                {
+                                    "bbox": [
+                                        461,
+                                        599.0,
+                                        967,
+                                        649.0
+                                    ],
+                                    "spans": [],
+                                    "index": 6
+                                },
+                                {
+                                    "bbox": [
+                                        461,
+                                        649.0,
+                                        967,
+                                        699.0
+                                    ],
+                                    "spans": [],
+                                    "index": 7
+                                },
+                                {
+                                    "bbox": [
+                                        461,
+                                        699.0,
+                                        967,
+                                        749.0
+                                    ],
+                                    "spans": [],
+                                    "index": 8
+                                },
+                                {
+                                    "bbox": [
+                                        461,
+                                        749.0,
+                                        967,
+                                        799.0
+                                    ],
+                                    "spans": [],
+                                    "index": 9
+                                },
+                                {
+                                    "bbox": [
+                                        461,
+                                        799.0,
+                                        967,
+                                        849.0
+                                    ],
+                                    "spans": [],
+                                    "index": 10
+                                },
+                                {
+                                    "bbox": [
+                                        461,
+                                        849.0,
+                                        967,
+                                        899.0
+                                    ],
+                                    "spans": [],
+                                    "index": 11
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 7.5
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        989,
+                        728,
+                        1239,
+                        768
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                990,
+                                725,
+                                1242,
+                                769
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        990,
+                                        725,
+                                        1242,
+                                        769
+                                    ],
+                                    "score": 0.996,
+                                    "content": "U ≈ 0,5 V à 0,6 V",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 12
+                        }
+                    ],
+                    "index": 12
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        180,
+                        941,
+                        1462,
+                        1039
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                183,
+                                936,
+                                1464,
+                                986
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        183,
+                                        936,
+                                        1464,
+                                        986
+                                    ],
+                                    "score": 0.992,
+                                    "content": "La cellule photovoltaïque est fabriquée à partir de deux couches de silicium (matériau semi-",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 13
+                        },
+                        {
+                            "bbox": [
+                                187,
+                                996,
+                                383,
+                                1045
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        187,
+                                        996,
+                                        383,
+                                        1045
+                                    ],
+                                    "score": 0.997,
+                                    "content": "conducteur) :",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 14
+                        }
+                    ],
+                    "index": 13.5
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        237,
+                        1057,
+                        1462,
+                        1273
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                282,
+                                1055,
+                                1464,
+                                1104
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        282,
+                                        1055,
+                                        1464,
+                                        1104
+                                    ],
+                                    "score": 0.995,
+                                    "content": "une couche dopée avec du bore qui possède moins d'électrons que le silicium, cette",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 15
+                        },
+                        {
+                            "bbox": [
+                                291,
+                                1118,
+                                878,
+                                1158
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        291,
+                                        1118,
+                                        878,
+                                        1158
+                                    ],
+                                    "score": 0.975,
+                                    "content": "zone est donc dopée positivement (zone P),",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 16
+                        },
+                        {
+                            "bbox": [
+                                287,
+                                1171,
+                                1463,
+                                1218
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        287,
+                                        1171,
+                                        1463,
+                                        1218
+                                    ],
+                                    "score": 0.989,
+                                    "content": "une couche dopée avec du phosphore qui possède plus d'électrons que le silicium,",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 17
+                        },
+                        {
+                            "bbox": [
+                                290,
+                                1232,
+                                965,
+                                1275
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        290,
+                                        1232,
+                                        965,
+                                        1275
+                                    ],
+                                    "score": 0.997,
+                                    "content": "cette zone est donc dopée négativement (zone N).",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 18
+                        }
+                    ],
+                    "index": 16.5
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        511,
+                        1319,
+                        1053,
+                        1640
+                    ],
+                    "blocks": [
+                        {
+                            "type": "image_body",
+                            "bbox": [
+                                511,
+                                1319,
+                                1053,
+                                1640
+                            ],
+                            "group_id": 1,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        511,
+                                        1319,
+                                        1053,
+                                        1640
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                511,
+                                                1319,
+                                                1053,
+                                                1640
+                                            ],
+                                            "score": 0.965,
+                                            "type": "image",
+                                            "image_path": "6a91402cafd84a434a42c97f40489f46efa5d7e7314c03697afad43a6086a401.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 21.5,
+                            "virtual_lines": [
+                                {
+                                    "bbox": [
+                                        511,
+                                        1319,
+                                        1053,
+                                        1372.5
+                                    ],
+                                    "spans": [],
+                                    "index": 19
+                                },
+                                {
+                                    "bbox": [
+                                        511,
+                                        1372.5,
+                                        1053,
+                                        1426.0
+                                    ],
+                                    "spans": [],
+                                    "index": 20
+                                },
+                                {
+                                    "bbox": [
+                                        511,
+                                        1426.0,
+                                        1053,
+                                        1479.5
+                                    ],
+                                    "spans": [],
+                                    "index": 21
+                                },
+                                {
+                                    "bbox": [
+                                        511,
+                                        1479.5,
+                                        1053,
+                                        1533.0
+                                    ],
+                                    "spans": [],
+                                    "index": 22
+                                },
+                                {
+                                    "bbox": [
+                                        511,
+                                        1533.0,
+                                        1053,
+                                        1586.5
+                                    ],
+                                    "spans": [],
+                                    "index": 23
+                                },
+                                {
+                                    "bbox": [
+                                        511,
+                                        1586.5,
+                                        1053,
+                                        1640.0
+                                    ],
+                                    "spans": [],
+                                    "index": 24
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 21.5
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        188,
+                        1688,
+                        1454,
+                        1963
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                188,
+                                1687,
+                                1455,
+                                1736
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        188,
+                                        1687,
+                                        1455,
+                                        1736
+                                    ],
+                                    "score": 0.995,
+                                    "content": "Lorsqu'un photon de la lumière arrive, son énergie crée une rupture entre un atome de silicium",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 25
+                        },
+                        {
+                            "bbox": [
+                                189,
+                                1748,
+                                1444,
+                                1794
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        189,
+                                        1748,
+                                        1444,
+                                        1794
+                                    ],
+                                    "score": 0.996,
+                                    "content": "et un électron, modifiant les charges électriques. Les atomes, chargés positivement, vont alors",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 26
+                        },
+                        {
+                            "bbox": [
+                                189,
+                                1805,
+                                1367,
+                                1849
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        189,
+                                        1805,
+                                        363,
+                                        1849
+                                    ],
+                                    "score": 1.0,
+                                    "content": "dans la zone",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        364,
+                                        1809,
+                                        390,
+                                        1841
+                                    ],
+                                    "score": 0.3,
+                                    "content": "\\mathrm { \\bf P }",
+                                    "type": "inline_equation"
+                                },
+                                {
+                                    "bbox": [
+                                        390,
+                                        1805,
+                                        1367,
+                                        1849
+                                    ],
+                                    "score": 0.992,
+                                    "content": "et les électrons, chargés négativement, dans la zone N. Une différence de",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 27
+                        },
+                        {
+                            "bbox": [
+                                187,
+                                1860,
+                                1422,
+                                1909
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        187,
+                                        1860,
+                                        532,
+                                        1909
+                                    ],
+                                    "score": 0.962,
+                                    "content": "potentiel électrique, c'est",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        533,
+                                        1867,
+                                        553,
+                                        1897
+                                    ],
+                                    "score": 0.38,
+                                    "content": "\\grave { \\mathbf { a } } \\cdot \\grave { \\mathbf { a } } .",
+                                    "type": "inline_equation"
+                                },
+                                {
+                                    "bbox": [
+                                        554,
+                                        1860,
+                                        1422,
+                                        1909
+                                    ],
+                                    "score": 0.984,
+                                    "content": "-dire une tension électrique, est ainsi créée. C'est ce qu'on appelle",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 28
+                        },
+                        {
+                            "bbox": [
+                                187,
+                                1916,
+                                485,
+                                1967
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        187,
+                                        1916,
+                                        485,
+                                        1967
+                                    ],
+                                    "score": 0.973,
+                                    "content": "l'effet photovoltaïque",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 29
+                        }
+                    ],
+                    "index": 27
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        189,
+                        2034,
+                        1467,
+                        2137
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                187,
+                                2032,
+                                1462,
+                                2082
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        187,
+                                        2032,
+                                        1462,
+                                        2082
+                                    ],
+                                    "score": 0.991,
+                                    "content": "A la surface, le contact électrique (électrode négative) est établi par la grille afin de permettre",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 30
+                        },
+                        {
+                            "bbox": [
+                                185,
+                                2088,
+                                1343,
+                                2144
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        185,
+                                        2088,
+                                        1343,
+                                        2144
+                                    ],
+                                    "score": 0.99,
+                                    "content": "à la lumière du soleil de passer à travers les contacts et de pénétrer dans le silicium.",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 31
+                        }
+                    ],
+                    "index": 30.5
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        1363,
+                        2120,
+                        1465,
+                        2163
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                1364,
+                                2114,
+                                1471,
+                                2167
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        1364,
+                                        2114,
+                                        1471,
+                                        2167
+                                    ],
+                                    "score": 0.999,
+                                    "content": "5/12",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 32
+                        }
+                    ],
+                    "index": 32
+                }
+            ],
+            "page_idx": 0,
+            "page_size": [
+                1653,
+                2339
+            ],
+            "discarded_blocks": [],
+            "para_blocks": [
+                {
+                    "type": "text",
+                    "bbox": [
+                        186,
+                        195,
+                        1408,
+                        237
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                193,
+                                189,
+                                1410,
+                                241
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        193,
+                                        189,
+                                        1410,
+                                        241
+                                    ],
+                                    "score": 0.988,
+                                    "content": "C’est le seul moyen connu actuellement pour convertir directement la lumière en électricité.",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 0
+                        }
+                    ],
+                    "index": 0,
+                    "bbox_fs": [
+                        193,
+                        189,
+                        1410,
+                        241
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        181,
+                        308,
+                        1468,
+                        465
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                185,
+                                303,
+                                1464,
+                                358
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        185,
+                                        303,
+                                        1464,
+                                        358
+                                    ],
+                                    "score": 0.99,
+                                    "content": "La cellule photovoltaïque constitue l’élément de base des panneaux solaires photovoltaïques.",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 1
+                        },
+                        {
+                            "bbox": [
+                                189,
+                                367,
+                                1464,
+                                410
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        189,
+                                        367,
+                                        1464,
+                                        410
+                                    ],
+                                    "score": 0.992,
+                                    "content": "Il s’agit d’un dispositif semi-conducteur à base de silicium délivrant une tension de l’ordre de",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 2
+                        },
+                        {
+                            "bbox": [
+                                193,
+                                423,
+                                361,
+                                469
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        193,
+                                        425,
+                                        346,
+                                        465
+                                    ],
+                                    "score": 0.75,
+                                    "content": "0 . 5 \\dot { 2 } 0 . 6 \\dot { 7 }",
+                                    "type": "inline_equation"
+                                },
+                                {
+                                    "bbox": [
+                                        347,
+                                        423,
+                                        361,
+                                        469
+                                    ],
+                                    "score": 0.664,
+                                    "content": ":",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 3
+                        }
+                    ],
+                    "index": 2,
+                    "bbox_fs": [
+                        185,
+                        303,
+                        1464,
+                        469
+                    ]
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        461,
+                        499,
+                        967,
+                        899
+                    ],
+                    "blocks": [
+                        {
+                            "type": "image_body",
+                            "bbox": [
+                                461,
+                                499,
+                                967,
+                                899
+                            ],
+                            "group_id": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        461,
+                                        499,
+                                        967,
+                                        899
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                461,
+                                                499,
+                                                967,
+                                                899
+                                            ],
+                                            "score": 0.956,
+                                            "type": "image",
+                                            "image_path": "4cd1a7786678e890d103d6aafd2036c9867d2d7dcfb2a546a2b9983a67cb4a5d.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 7.5,
+                            "virtual_lines": [
+                                {
+                                    "bbox": [
+                                        461,
+                                        499,
+                                        967,
+                                        549.0
+                                    ],
+                                    "spans": [],
+                                    "index": 4
+                                },
+                                {
+                                    "bbox": [
+                                        461,
+                                        549.0,
+                                        967,
+                                        599.0
+                                    ],
+                                    "spans": [],
+                                    "index": 5
+                                },
+                                {
+                                    "bbox": [
+                                        461,
+                                        599.0,
+                                        967,
+                                        649.0
+                                    ],
+                                    "spans": [],
+                                    "index": 6
+                                },
+                                {
+                                    "bbox": [
+                                        461,
+                                        649.0,
+                                        967,
+                                        699.0
+                                    ],
+                                    "spans": [],
+                                    "index": 7
+                                },
+                                {
+                                    "bbox": [
+                                        461,
+                                        699.0,
+                                        967,
+                                        749.0
+                                    ],
+                                    "spans": [],
+                                    "index": 8
+                                },
+                                {
+                                    "bbox": [
+                                        461,
+                                        749.0,
+                                        967,
+                                        799.0
+                                    ],
+                                    "spans": [],
+                                    "index": 9
+                                },
+                                {
+                                    "bbox": [
+                                        461,
+                                        799.0,
+                                        967,
+                                        849.0
+                                    ],
+                                    "spans": [],
+                                    "index": 10
+                                },
+                                {
+                                    "bbox": [
+                                        461,
+                                        849.0,
+                                        967,
+                                        899.0
+                                    ],
+                                    "spans": [],
+                                    "index": 11
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 7.5
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        989,
+                        728,
+                        1239,
+                        768
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                990,
+                                725,
+                                1242,
+                                769
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        990,
+                                        725,
+                                        1242,
+                                        769
+                                    ],
+                                    "score": 0.996,
+                                    "content": "U ≈ 0,5 V à 0,6 V",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 12
+                        }
+                    ],
+                    "index": 12,
+                    "bbox_fs": [
+                        990,
+                        725,
+                        1242,
+                        769
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        180,
+                        941,
+                        1462,
+                        1039
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                183,
+                                936,
+                                1464,
+                                986
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        183,
+                                        936,
+                                        1464,
+                                        986
+                                    ],
+                                    "score": 0.992,
+                                    "content": "La cellule photovoltaïque est fabriquée à partir de deux couches de silicium (matériau semi-",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 13
+                        },
+                        {
+                            "bbox": [
+                                187,
+                                996,
+                                383,
+                                1045
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        187,
+                                        996,
+                                        383,
+                                        1045
+                                    ],
+                                    "score": 0.997,
+                                    "content": "conducteur) :",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 14
+                        }
+                    ],
+                    "index": 13.5,
+                    "bbox_fs": [
+                        183,
+                        936,
+                        1464,
+                        1045
+                    ]
+                },
+                {
+                    "type": "list",
+                    "bbox": [
+                        237,
+                        1057,
+                        1462,
+                        1273
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                282,
+                                1055,
+                                1464,
+                                1104
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        282,
+                                        1055,
+                                        1464,
+                                        1104
+                                    ],
+                                    "score": 0.995,
+                                    "content": "une couche dopée avec du bore qui possède moins d'électrons que le silicium, cette",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 15
+                        },
+                        {
+                            "bbox": [
+                                291,
+                                1118,
+                                878,
+                                1158
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        291,
+                                        1118,
+                                        878,
+                                        1158
+                                    ],
+                                    "score": 0.975,
+                                    "content": "zone est donc dopée positivement (zone P),",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 16,
+                            "is_list_end_line": true
+                        },
+                        {
+                            "bbox": [
+                                287,
+                                1171,
+                                1463,
+                                1218
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        287,
+                                        1171,
+                                        1463,
+                                        1218
+                                    ],
+                                    "score": 0.989,
+                                    "content": "une couche dopée avec du phosphore qui possède plus d'électrons que le silicium,",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 17,
+                            "is_list_start_line": true
+                        },
+                        {
+                            "bbox": [
+                                290,
+                                1232,
+                                965,
+                                1275
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        290,
+                                        1232,
+                                        965,
+                                        1275
+                                    ],
+                                    "score": 0.997,
+                                    "content": "cette zone est donc dopée négativement (zone N).",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 18,
+                            "is_list_end_line": true
+                        }
+                    ],
+                    "index": 16.5,
+                    "bbox_fs": [
+                        282,
+                        1055,
+                        1464,
+                        1275
+                    ]
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        511,
+                        1319,
+                        1053,
+                        1640
+                    ],
+                    "blocks": [
+                        {
+                            "type": "image_body",
+                            "bbox": [
+                                511,
+                                1319,
+                                1053,
+                                1640
+                            ],
+                            "group_id": 1,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        511,
+                                        1319,
+                                        1053,
+                                        1640
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                511,
+                                                1319,
+                                                1053,
+                                                1640
+                                            ],
+                                            "score": 0.965,
+                                            "type": "image",
+                                            "image_path": "6a91402cafd84a434a42c97f40489f46efa5d7e7314c03697afad43a6086a401.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 21.5,
+                            "virtual_lines": [
+                                {
+                                    "bbox": [
+                                        511,
+                                        1319,
+                                        1053,
+                                        1372.5
+                                    ],
+                                    "spans": [],
+                                    "index": 19
+                                },
+                                {
+                                    "bbox": [
+                                        511,
+                                        1372.5,
+                                        1053,
+                                        1426.0
+                                    ],
+                                    "spans": [],
+                                    "index": 20
+                                },
+                                {
+                                    "bbox": [
+                                        511,
+                                        1426.0,
+                                        1053,
+                                        1479.5
+                                    ],
+                                    "spans": [],
+                                    "index": 21
+                                },
+                                {
+                                    "bbox": [
+                                        511,
+                                        1479.5,
+                                        1053,
+                                        1533.0
+                                    ],
+                                    "spans": [],
+                                    "index": 22
+                                },
+                                {
+                                    "bbox": [
+                                        511,
+                                        1533.0,
+                                        1053,
+                                        1586.5
+                                    ],
+                                    "spans": [],
+                                    "index": 23
+                                },
+                                {
+                                    "bbox": [
+                                        511,
+                                        1586.5,
+                                        1053,
+                                        1640.0
+                                    ],
+                                    "spans": [],
+                                    "index": 24
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 21.5
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        188,
+                        1688,
+                        1454,
+                        1963
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                188,
+                                1687,
+                                1455,
+                                1736
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        188,
+                                        1687,
+                                        1455,
+                                        1736
+                                    ],
+                                    "score": 0.995,
+                                    "content": "Lorsqu'un photon de la lumière arrive, son énergie crée une rupture entre un atome de silicium",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 25
+                        },
+                        {
+                            "bbox": [
+                                189,
+                                1748,
+                                1444,
+                                1794
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        189,
+                                        1748,
+                                        1444,
+                                        1794
+                                    ],
+                                    "score": 0.996,
+                                    "content": "et un électron, modifiant les charges électriques. Les atomes, chargés positivement, vont alors",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 26
+                        },
+                        {
+                            "bbox": [
+                                189,
+                                1805,
+                                1367,
+                                1849
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        189,
+                                        1805,
+                                        363,
+                                        1849
+                                    ],
+                                    "score": 1.0,
+                                    "content": "dans la zone",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        364,
+                                        1809,
+                                        390,
+                                        1841
+                                    ],
+                                    "score": 0.3,
+                                    "content": "\\mathrm { \\bf P }",
+                                    "type": "inline_equation"
+                                },
+                                {
+                                    "bbox": [
+                                        390,
+                                        1805,
+                                        1367,
+                                        1849
+                                    ],
+                                    "score": 0.992,
+                                    "content": "et les électrons, chargés négativement, dans la zone N. Une différence de",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 27
+                        },
+                        {
+                            "bbox": [
+                                187,
+                                1860,
+                                1422,
+                                1909
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        187,
+                                        1860,
+                                        532,
+                                        1909
+                                    ],
+                                    "score": 0.962,
+                                    "content": "potentiel électrique, c'est",
+                                    "type": "text"
+                                },
+                                {
+                                    "bbox": [
+                                        533,
+                                        1867,
+                                        553,
+                                        1897
+                                    ],
+                                    "score": 0.38,
+                                    "content": "\\grave { \\mathbf { a } } \\cdot \\grave { \\mathbf { a } } .",
+                                    "type": "inline_equation"
+                                },
+                                {
+                                    "bbox": [
+                                        554,
+                                        1860,
+                                        1422,
+                                        1909
+                                    ],
+                                    "score": 0.984,
+                                    "content": "-dire une tension électrique, est ainsi créée. C'est ce qu'on appelle",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 28
+                        },
+                        {
+                            "bbox": [
+                                187,
+                                1916,
+                                485,
+                                1967
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        187,
+                                        1916,
+                                        485,
+                                        1967
+                                    ],
+                                    "score": 0.973,
+                                    "content": "l'effet photovoltaïque",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 29
+                        }
+                    ],
+                    "index": 27,
+                    "bbox_fs": [
+                        187,
+                        1687,
+                        1455,
+                        1967
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        189,
+                        2034,
+                        1467,
+                        2137
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                187,
+                                2032,
+                                1462,
+                                2082
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        187,
+                                        2032,
+                                        1462,
+                                        2082
+                                    ],
+                                    "score": 0.991,
+                                    "content": "A la surface, le contact électrique (électrode négative) est établi par la grille afin de permettre",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 30
+                        },
+                        {
+                            "bbox": [
+                                185,
+                                2088,
+                                1343,
+                                2144
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        185,
+                                        2088,
+                                        1343,
+                                        2144
+                                    ],
+                                    "score": 0.99,
+                                    "content": "à la lumière du soleil de passer à travers les contacts et de pénétrer dans le silicium.",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 31
+                        }
+                    ],
+                    "index": 30.5,
+                    "bbox_fs": [
+                        185,
+                        2032,
+                        1462,
+                        2144
+                    ]
+                },
+                {
+                    "type": "text",
+                    "bbox": [
+                        1363,
+                        2120,
+                        1465,
+                        2163
+                    ],
+                    "lines": [
+                        {
+                            "bbox": [
+                                1364,
+                                2114,
+                                1471,
+                                2167
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        1364,
+                                        2114,
+                                        1471,
+                                        2167
+                                    ],
+                                    "score": 0.999,
+                                    "content": "5/12",
+                                    "type": "text"
+                                }
+                            ],
+                            "index": 32
+                        }
+                    ],
+                    "index": 32,
+                    "bbox_fs": [
+                        1364,
+                        2114,
+                        1471,
+                        2167
+                    ]
+                }
+            ]
+        }
+    ],
+    "_backend": "pipeline",
+    "_version_name": "2.7.0"
+}
